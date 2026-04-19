@@ -1,0 +1,58 @@
+# CinePlus - Proyecto Aplicaciones Web
+
+## Datos del estudiante
+
+* Nombre: 
+* Carrera: Ingeniería en Sistemas
+* Materia: Aplicaciones Web
+* Universidad: Universidad Politécnica Salesiana
+
+---
+
+## Descripción del proyecto
+
+CinePlus es una aplicación web que permite visualizar películas en cartelera, ver sus detalles, tráileres, reseñas y realizar simulaciones de renta.
+
+---
+
+## Funcionalidades implementadas
+
+✔ Carga dinámica de películas con AJAX
+✔ Visualización de detalle de película
+✔ Tráiler embebido
+✔ Sistema de precios (estreno / cartelera)
+✔ Badge dinámico (Próximamente, Estreno, Cartelera)
+✔ Reseñas cargadas desde JSON con estrellas
+✔ Simulación de carga con spinner (5 segundos)
+✔ Modal para tráiler
+✔ Formulario de contacto validado
+✔ Formulario de renta con cálculo
+✔ Uso de localStorage (alerta bienvenida)
+✔ Animaciones en la carga de películas
+✔ Diseño personalizado con CSS y Google Fonts
+
+---
+
+## Instrucciones de uso
+
+1. Abrir el proyecto en Visual Studio Code
+2. Ejecutar con Live Server
+3. Navegar por:
+
+   * Inicio → ver películas
+   * Ver más → detalles
+   * Contacto → formulario
+   * Renta → simulación
+
+---
+
+## Estructura del proyecto
+
+* /css
+* /data
+* /img
+* /js
+* /pages
+* /index
+
+

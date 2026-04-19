@@ -1,0 +1,47 @@
+[
+  {
+    "peliculaId": 1,
+    "comentario": "Excelente película, muy entretenida y con buenos efectos.",
+    "calificacion": 5
+  },
+  {
+    "peliculaId": 1,
+    "comentario": "Buena historia pero algo larga en algunas partes.",
+    "calificacion": 3
+  },
+  {
+    "peliculaId": 2,
+    "comentario": "Muy recomendada, actuaciones increíbles.",
+    "calificacion": 4
+  },
+  {
+    "peliculaId": 3,
+    "comentario": "me gustó mucho,la actuacion del joker fue increíble.",
+    "calificacion": 5
+  },
+  {
+    "peliculaId": 4,
+    "comentario": "Una obra maestra de la ciencia ficción, visualmente impresionante.",
+    "calificacion": 5
+  },
+  {
+    "peliculaId": 5,
+    "comentario": "Divertida y emocionante, perfecta para toda la familia.",
+    "calificacion": 4
+  },
+  {
+    "peliculaId": 6,
+    "comentario": "No es tan buena como esperaba, el guion es un poco flojo.",
+    "calificacion": 2
+  },
+  {
+    "peliculaId": 7,
+    "comentario": "Una aventura épica que me mantuvo pegado a la pantalla.",
+    "calificacion": 5
+  },
+  {
+    "peliculaId": 8,
+    "comentario": "Una biografía fascinante que captura la esencia de Michael Jackson.",
+    "calificacion": 4
+    }
+]

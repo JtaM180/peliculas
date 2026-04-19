@@ -1,0 +1,93 @@
+[
+  {
+    "id": 1,
+    "titulo": "Dune",
+    "imagen": "dune.jpg",
+    "genero": "Aventura",
+    "sinopsis": "En el árido planeta Arrakis, el joven Paul Atreides se enfrenta a un destino extraordinario cuando su familia asume el control de la producción de la especia. Entre traiciones, conflictos políticos y fuerzas misteriosas, Paul descubre su poder y el papel que podría desempeñar en el futuro del universo entero, mientras lucha por sobrevivir en un entorno hostil y desértico.",
+    "trailer": "https://www.youtube.com/embed/mSY_NbSmaUI",
+    "estrenos": "2026-11-12",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00 
+    }
+  },
+  {
+    "id": 2,
+    "titulo": "50 primeras citas",
+    "imagen": "50-primeras-citas.jpg",
+    "genero": "Comedia",
+    "sinopsis": "Henry se enamora de Lucy, una mujer con pérdida de memoria a corto plazoDecidido a conquistarla constantemente, Henry crea nuevas formas de enamorarla a diario, enfrentando desafíos emocionales mientras demuestra que el amor puede persistir incluso en circunstancias difíciles y repetitivas.",
+    "trailer": "https://www.youtube.com/embed/17KJk3ErIx0",
+    "estrenos": "2026-09-20",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00
+    }
+  },
+  {
+    "id": 3,
+    "titulo": "Batman Caballero de la Noche",
+    "imagen": "batman-caballero-de-la-noche.webp",
+    "genero": "Acción",
+    "sinopsis": "Batman enfrenta al Joker, un criminal caótico que siembra el terror en Gotham. Mientras lucha por mantener el orden, Bruce Wayne se enfrenta a dilemas morales que ponen a prueba sus principios. Con la ayuda del fiscal Harvey Dent, intenta salvar la ciudad, pero las decisiones tomadas cambian su destino para siempre.",
+    "trailer": "https://www.youtube.com/embed/dzQtWkpc2-c",
+    "estrenos": "2026-07-21",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00
+    }
+  },
+  {
+    "id": 4,
+    "titulo": "Proyecto Fin del Mundo",
+    "imagen": "proyecto-salvacion.jpg",
+    "genero": " ciencia ficción dura, aventura y drama espacial",
+    "sinopsis": "Ryland Grace despierta solo en una nave espacial sin recordar su misión. Poco a poco descubre que debe salvar a la Tierra de una amenaza que apaga el Sol. En el proceso, forma una inesperada alianza con un ser extraterrestre, combinando ciencia, ingenio y amistad para intentar evitar la extinción humana.",
+    "trailer": "https://www.youtube.com/embed/448usLAnZr4",
+    "estrenos": "2026-02-10",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00 
+    }
+  },
+  { 
+     "id": 5,
+    "titulo": "SPIDER-MAN: UN NUENO DIA",
+    "imagen": "spider-man un nuevo dia.jpg",
+    "genero": "acción-aventura y ciencia ficción",
+    "sinopsis": "Tras los eventos que borraron su identidad del mundo, Peter Parker comienza de cero: sin amigos que recuerden quién es ni apoyo cercano. Mientras intenta reconstruir su vida, debe enfrentar nuevas amenazas en solitario. En este “nuevo día”, aprende que ser Spider-Man implica sacrificios constantes y redefinir quién quiere ser.",
+    "trailer": "https://www.youtube.com/embed/aBlsrtxuwss",
+    "estrenos": "2026-04-10",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00 
+    }
+  },
+  {
+    "id": 7,
+    "titulo": "Mario Galaxy",
+    "imagen": "supermariogalaxy.jpg",
+    "genero": "Acción y Aventura",
+    "sinopsis": "Mario viaja por el espacio para rescatar a la princesa Peach de Bowser. Acompañado por Rosalina y los destellos, explora galaxias llenas de desafíos gravitatorios únicos. En su aventura, recolecta estrellas de poder mientras descubre un universo mágico donde la física cambia y cada mundo presenta nuevos retos.",
+    "trailer": "https://www.youtube.com/embed/ipzEY7c7it8",
+    "estrenos": "2025-04-15",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00 
+    }
+  },
+  {
+    "id": 8,
+    "titulo": "Michael",
+    "imagen": "michael.avif",
+    "genero": "Biografía, Drama, Músical",
+    "sinopsis": "Se narra la vida de Michael Jackson desde sus inicios en los Jackson 5 hasta convertirse en el “Rey del Pop”. La película muestra su talento, ambición y evolución artística, destacando los momentos clave que lo llevaron a convertirse en una leyenda mundial de la música.",
+    "trailer": "https://www.youtube.com/embed/wPAMzoUF9IE",
+    "estrenos": "2025-01-01",
+    "precios": {
+      "estreno": 5.00,
+      "normal": 3.00 
+    }
+  }
+]
